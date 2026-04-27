@@ -1,0 +1,134 @@
+/* Scroll to top */
+.scroll-top-btn {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  z-index: 999;
+  width: 46px;
+  height: 46px;
+  background: #1a6b3c;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(26, 107, 60, 0.45);
+  transition: all 0.3s ease;
+  animation: fadeSlideIn 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background: #0f4a28;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(26, 107, 60, 0.5);
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Floating cluster */
+.floating-cluster {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+/* Expandable items */
+.float-items {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.float-items.open {
+  max-height: 200px;
+  opacity: 1;
+}
+
+/* Individual buttons */
+.float-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 10px 16px 10px 14px;
+  border-radius: 50px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  white-space: nowrap;
+}
+
+.float-btn:hover {
+  transform: translateX(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+.float-btn.whatsapp {
+  background: #25d366;
+}
+
+.float-btn.whatsapp:hover {
+  background: #1da851;
+}
+
+.float-btn.facebook {
+  background: #1877f2;
+}
+
+.float-btn.facebook:hover {
+  background: #1558b0;
+}
+
+.float-label {
+  font-size: 0.88rem;
+}
+
+/* Toggle button */
+.float-toggle {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  background: #f4a623;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(244, 166, 35, 0.5);
+  transition: all 0.3s ease;
+}
+
+.float-toggle:hover {
+  background: #d4891a;
+  transform: scale(1.08);
+}
+
+.float-toggle.active {
+  background: #e74c3c;
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.45);
+  transform: rotate(0deg);
+}
+
+.float-toggle.active:hover {
+  background: #c0392b;
+}

@@ -1,0 +1,181 @@
+.tours {
+  padding: 6rem 2rem;
+  background: #fff;
+}
+
+.tours-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.filter-btn {
+  background: #f0f4f1;
+  border: 2px solid transparent;
+  color: #555;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  border-color: #1a6b3c;
+  color: #1a6b3c;
+}
+
+.filter-btn.active {
+  background: #1a6b3c;
+  color: #fff;
+  border-color: #1a6b3c;
+}
+
+.tours-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.tour-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.14);
+}
+
+.tour-img-wrap {
+  position: relative;
+  overflow: hidden;
+  height: 220px;
+}
+
+.tour-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.tour-card:hover .tour-img-wrap img {
+  transform: scale(1.08);
+}
+
+.tour-category {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(26, 107, 60, 0.9);
+  color: #fff;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tour-price {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: #f4a623;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.tour-body {
+  padding: 1.4rem;
+}
+
+.tour-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.8rem;
+}
+
+.tour-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.tour-meta svg {
+  color: #1a6b3c;
+}
+
+.tour-rating {
+  color: #f4a623 !important;
+  font-weight: 700;
+}
+
+.tour-rating svg {
+  color: #f4a623 !important;
+}
+
+.tour-body h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.6rem;
+}
+
+.tour-body p {
+  font-size: 0.88rem;
+  color: #6c757d;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.tour-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: 2px solid #1a6b3c;
+  color: #1a6b3c;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+}
+
+.tour-btn:hover {
+  background: #1a6b3c;
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .tours-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tours-grid {
+    grid-template-columns: 1fr;
+  }
+}
